@@ -168,6 +168,13 @@ def clean(t):
     return t.strip()
 
 
+def scrub_brand(t):
+    """503MD must never surface a sibling brand's name in public copy. The source
+    peptide library is shared with FitClinicMD and its summaries name the
+    "FitClinicMD studies database"; rewrite that to 503MD before it ships."""
+    return (t or "").replace("FitClinicMD", "503MD")
+
+
 def bullet(reg_text, label):
     """Pull the value after '- **Label:**' in the regulatory block."""
     m = re.search(r"\*\*" + re.escape(label) + r":?\*\*\s*(.+)", reg_text)
@@ -195,8 +202,8 @@ for slug, base in compounds.items():
     goals = meta.get("goals", []) or []
     reg = sec.get("Regulatory status", "")
 
-    summary = clean(sec.get("Summary", ""))
-    mechanism = clean(sec.get("Mechanism", ""))
+    summary = scrub_brand(clean(sec.get("Summary", "")))
+    mechanism = scrub_brand(clean(sec.get("Mechanism", "")))
 
     # studies for this compound
     st = []
