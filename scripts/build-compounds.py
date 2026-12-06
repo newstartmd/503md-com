@@ -171,8 +171,16 @@ def clean(t):
 def scrub_brand(t):
     """503MD must never surface a sibling brand's name in public copy. The source
     peptide library is shared with FitClinicMD and its summaries name the
-    "FitClinicMD studies database"; rewrite that to 503MD before it ships."""
-    return (t or "").replace("FitClinicMD", "503MD")
+    "FitClinicMD studies database"; rewrite that to 503MD before it ships.
+    Also drops the source's "(TGA pending)" note — TGA is Australia's regulator
+    and has no place on a US 503A/503B reference."""
+    return (t or "").replace("FitClinicMD", "503MD").replace(" (TGA pending)", "")
+
+
+def strip_entry_tags(name):
+    """Remove bracketed data-entry tags like "[NEW, sport]" from public names so
+    they never reach a page H1 or <title>."""
+    return re.sub(r"\s*\[[^\]]*\]", "", name or "").strip()
 
 
 def bullet(reg_text, label):
@@ -221,7 +229,7 @@ for slug, base in compounds.items():
 
     out[slug] = {
         "slug": slug,
-        "name": meta.get("title") or base.get("name") or slug,
+        "name": strip_entry_tags(meta.get("title") or base.get("name") or slug),
         "tier": base.get("tier"),
         "grade": base.get("grade", ""),
         "gradeLetter": first_grade(base.get("grade", "")),
