@@ -29,7 +29,7 @@
     "@types/react-dom": "19.3.0",
     "autoprefixer": "10.7.1",
     "eslint": "8.57.1",
-    "eslint-config-next": "15.5.21",
+    "eslint-config-next": "16.5.0",
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.3",
     "typescript": "5.7.2"
