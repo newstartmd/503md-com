@@ -13,7 +13,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "Unimolecular GLP-1/amylin agonist. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Unimolecular GLP-1/amylin agonist. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Unimolecular GLP-1/amylin agonist.",
   "oneLiner": "Unimolecular GLP-1/amylin agonist.",
   "fda": "Phase 3 (Novo Nordisk); investigational.",
@@ -47,7 +47,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "hGH 177-191 analog. Research verification: Yes (TGA pending). 0 human study record(s) in the FitClinicMD studies database.",
+  "summary": "hGH 177-191 analog. Research verification: Yes. 0 human study record(s) in the 503MD studies database.",
   "mechanism": "Claimed lipolytic fragment.",
   "oneLiner": "Claimed lipolytic fragment.",
   "fda": "Not approved.",
@@ -71,7 +71,7 @@
   "goalLabels": [
    "Hormone optimization / menopause / low T"
   ],
-  "summary": "Aromatase inhibitors. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Aromatase inhibitors. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Block aromatase.",
   "oneLiner": "Block aromatase.",
   "fda": "Approved for breast cancer (anastrozole, letrozole, exemestane); off-label in men.",
@@ -105,7 +105,7 @@
   "goalLabels": [
    "Recovery / injury"
   ],
-  "summary": "Synthetic gastric pentadecapeptide. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Synthetic gastric pentadecapeptide. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "Proposed NO/VEGF/growth-factor effects; rodent data.",
   "oneLiner": "Proposed NO/VEGF/growth-factor effects; rodent data.",
   "fda": "Not approved.",
@@ -149,7 +149,7 @@
   "goalLabels": [
    "Sexual function"
   ],
-  "summary": "MC4R agonist. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "MC4R agonist. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "MC4R agonist.",
   "oneLiner": "MC4R agonist.",
   "fda": "Approved: Vyleesi (acquired HSDD, premenopausal women).",
@@ -192,7 +192,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "Long-acting amylin analog. Research verification: Yes (TGA pending). 3 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Long-acting amylin analog. Research verification: Yes. 3 human study record(s) in the 503MD studies database.",
   "mechanism": "Amylin/calcitonin receptor agonist, weekly.",
   "oneLiner": "Amylin/calcitonin receptor agonist, weekly.",
   "fda": "CagriSema filed with FDA Dec 2025; not approved as of Oct 2026 (secondary sources; confirm on Drugs@FDA).",
@@ -244,7 +244,7 @@
   "goalLabels": [
    "Muscle / body composition"
   ],
-  "summary": "GHRH analog (DAC). Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "GHRH analog (DAC). Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Albumin-binding GHRH; t½ ~6-8 d.",
   "oneLiner": "Albumin-binding GHRH; t½ ~6-8 d.",
   "fda": "Not approved.",
@@ -280,7 +280,7 @@
    "Hormone optimization / menopause / low T",
    "Sexual function"
   ],
-  "summary": "SERMs. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "SERMs. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "Hypothalamic ER antagonism ↑LH/FSH.",
   "oneLiner": "Hypothalamic ER antagonism ↑LH/FSH.",
   "fda": "Clomiphene approved for female ovulation induction (off-label in men). Enclomiphene not approved (NDA not approved).",
@@ -325,7 +325,7 @@
    "Hormone optimization / menopause / low T",
    "Longevity"
   ],
-  "summary": "Adrenal steroid precursors. Research verification: Yes (TGA pending). 3 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Adrenal steroid precursors. Research verification: Yes. 3 human study record(s) in the 503MD studies database.",
   "mechanism": "Precursors to androgens/estrogens/neurosteroids.",
   "oneLiner": "Precursors to androgens/estrogens/neurosteroids.",
   "fda": "Dietary supplements in US (not drugs); prasterone vaginal insert (Intrarosa) approved.",
@@ -377,7 +377,7 @@
   "goalLabels": [
    "Cognition"
   ],
-  "summary": "Angiotensin IV analog. Research verification: Yes (TGA pending). 0 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Angiotensin IV analog. Research verification: Yes. 0 human study record(s) in the 503MD studies database.",
   "mechanism": "HGF/c-Met potentiator.",
   "oneLiner": "HGF/c-Met potentiator.",
   "fda": "Not approved.",
@@ -401,7 +401,7 @@
   "goalLabels": [
    "Longevity"
   ],
-  "summary": "Cardiolipin-binding tetrapeptide. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Cardiolipin-binding tetrapeptide. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "Binds inner mitochondrial membrane cardiolipin.",
   "oneLiner": "Binds inner mitochondrial membrane cardiolipin.",
   "fda": "Accelerated approval Sep 19 2025: Forzinity (Barth syndrome, ≥30 kg) — confirmatory trial NCT07531251.",
@@ -444,7 +444,7 @@
   "goalLabels": [
    "Hormone optimization / menopause / low T"
   ],
-  "summary": "Sex steroids. Research verification: Yes (TGA pending). 4 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Sex steroids. Research verification: Yes. 4 human study record(s) in the 503MD studies database.",
   "mechanism": "ER/PR agonists.",
   "oneLiner": "ER/PR agonists.",
   "fda": "Approved (many).",
@@ -507,7 +507,7 @@
    "Skin",
    "Recovery / injury"
   ],
-  "summary": "Copper tripeptide. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Copper tripeptide. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Copper-binding tripeptide; collagen synthesis in vitro.",
   "oneLiner": "Copper-binding tripeptide; collagen synthesis in vitro.",
   "fda": "Not approved as drug; topical cosmetic use legal.",
@@ -541,7 +541,7 @@
   "goalLabels": [
    "Muscle / body composition"
   ],
-  "summary": "GH-releasing peptides. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "GH-releasing peptides. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "GHS-R1a agonists.",
   "oneLiner": "GHS-R1a agonists.",
   "fda": "Not approved in US.",
@@ -575,7 +575,7 @@
   "goalLabels": [
    "Hormone optimization / menopause / low T"
   ],
-  "summary": "GnRH agonists/antagonists. Research verification: Yes (TGA pending). 5 human study record(s) in the FitClinicMD studies database.",
+  "summary": "GnRH agonists/antagonists. Research verification: Yes. 5 human study record(s) in the 503MD studies database.",
   "mechanism": "GnRH agonists (leuprolide, triptorelin, goserelin) cause downregulation; antagonists (degarelix, relugolix, elagolix) block directly.",
   "oneLiner": "GnRH agonists (leuprolide, triptorelin, goserelin) cause downregulation; antagonists (degarelix, relugolix, elagolix) block directly.",
   "fda": "Approved: Lupron/Eligard/Fensolvi (leuprolide), degarelix (Firmagon), relugolix (Orgovyx), elagolix (Orilissa). Gonadorelin (Factrel) discontinued in US.",
@@ -647,7 +647,7 @@
    "Hormone optimization / menopause / low T",
    "Sexual function"
   ],
-  "summary": "Gonadotropin. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Gonadotropin. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "LH-receptor agonist.",
   "oneLiner": "LH-receptor agonist.",
   "fda": "Approved (Novarel, Pregnyl) for hypogonadotropic hypogonadism, ovulation induction; not for weight loss (label disclaimer).",
@@ -681,7 +681,7 @@
   "goalLabels": [
    "Longevity"
   ],
-  "summary": "Mitochondrial-derived peptide. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Mitochondrial-derived peptide. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Cytoprotective mitokine.",
   "oneLiner": "Cytoprotective mitokine.",
   "fda": "Not approved.",
@@ -715,7 +715,7 @@
   "goalLabels": [
    "Muscle / body composition"
   ],
-  "summary": "IGF-1 analogs. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database. Approval note: mecasermin (Increlex) is FDA-approved for severe primary IGF-1 deficiency in children (approved 2005). The page-level Tier 3 rating applies to IGF-1 LR3, which is unapproved and not compoundable, and to any non-approved use of mecasermin.",
+  "summary": "IGF-1 analogs. Research verification: Yes. 1 human study record(s) in the 503MD studies database. Approval note: mecasermin (Increlex) is FDA-approved for severe primary IGF-1 deficiency in children (approved 2005). The page-level Tier 3 rating applies to IGF-1 LR3, which is unapproved and not compoundable, and to any non-approved use of mecasermin.",
   "mechanism": "IGF-1R agonist.",
   "oneLiner": "IGF-1R agonist.",
   "fda": "Mecasermin (Increlex) approved for severe primary IGFD in children; LR3 unapproved.",
@@ -751,7 +751,7 @@
    "Muscle / body composition",
    "Recovery / injury"
   ],
-  "summary": "Ghrelin-receptor agonist. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Ghrelin-receptor agonist. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Selective GHS-R1a agonist.",
   "oneLiner": "Selective GHS-R1a agonist.",
   "fda": "Not approved.",
@@ -787,7 +787,7 @@
    "Hormone optimization / menopause / low T",
    "Sexual function"
   ],
-  "summary": "Neuropeptide. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Neuropeptide. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "KISS1R → GnRH.",
   "oneLiner": "KISS1R → GnRH.",
   "fda": "Not approved.",
@@ -821,7 +821,7 @@
   "goalLabels": [
    "Recovery / injury"
   ],
-  "summary": "α-MSH tripeptide. Research verification: Yes (TGA pending). 0 human study record(s) in the FitClinicMD studies database (plus 1 preclinical animal/lab record(s), shown for context only).",
+  "summary": "α-MSH tripeptide. Research verification: Yes. 0 human study record(s) in the 503MD studies database (plus 1 preclinical animal/lab record(s), shown for context only).",
   "mechanism": "NF-κB anti-inflammatory.",
   "oneLiner": "NF-κB anti-inflammatory.",
   "fda": "Not approved.",
@@ -856,7 +856,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "GLP-1 RA. Research verification: Yes (TGA pending). 4 human study record(s) in the FitClinicMD studies database.",
+  "summary": "GLP-1 RA. Research verification: Yes. 4 human study record(s) in the 503MD studies database.",
   "mechanism": "Daily GLP-1RA; t½ ~13 h.",
   "oneLiner": "Daily GLP-1RA; t½ ~13 h.",
   "fda": "Approved: Victoza (T2D ≥10 y), Saxenda (obesity ≥12 y); generics available.",
@@ -917,7 +917,7 @@
   "goalLabels": [
    "Recovery / injury"
   ],
-  "summary": "Cathelicidin. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Cathelicidin. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Antimicrobial/immunomodulatory.",
   "oneLiner": "Antimicrobial/immunomodulatory.",
   "fda": "Not approved.",
@@ -951,7 +951,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "Glucagon/GLP-1 dual agonist. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Glucagon/GLP-1 dual agonist. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Glucagon/GLP-1 dual agonist.",
   "oneLiner": "Glucagon/GLP-1 dual agonist.",
   "fda": "Approved in China (Innovent); not FDA/EMA-approved.",
@@ -987,7 +987,7 @@
    "Skin",
    "Sexual function"
   ],
-  "summary": "Melanocortin agonists. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Melanocortin agonists. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "MC1R (pigment), MC3/4R.",
   "oneLiner": "MC1R (pigment), MC3/4R.",
   "fda": "Afamelanotide: Scenesse implant approved (EPP). MT-II: unapproved.",
@@ -1032,7 +1032,7 @@
    "Muscle / body composition",
    "Sleep"
   ],
-  "summary": "Oral GH secretagogue. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Oral GH secretagogue. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "Oral ghrelin mimetic; t½ ~24 h.",
   "oneLiner": "Oral ghrelin mimetic; t½ ~24 h.",
   "fda": "Not approved.",
@@ -1077,7 +1077,7 @@
    "Longevity",
    "Weight loss"
   ],
-  "summary": "Mitochondrial-derived peptide. Research verification: Yes (TGA pending). 0 human study record(s) in the FitClinicMD studies database (plus 1 preclinical animal/lab record(s), shown for context only).",
+  "summary": "Mitochondrial-derived peptide. Research verification: Yes. 0 human study record(s) in the 503MD studies database (plus 1 preclinical animal/lab record(s), shown for context only).",
   "mechanism": "AMPK activation.",
   "oneLiner": "AMPK activation.",
   "fda": "Not approved.",
@@ -1112,7 +1112,7 @@
   "goalLabels": [
    "Muscle / body composition"
   ],
-  "summary": "AAS. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "AAS. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "AR agonist (19-nortestosterone).",
   "oneLiner": "AR agonist (19-nortestosterone).",
   "fda": "Nandrolone decanoate: approved ANDA history (anemia of CKD); US availability limited (not verified in this pass).",
@@ -1151,7 +1151,7 @@
   "classLabel": "Metabolic (other)",
   "goals": [],
   "goalLabels": [],
-  "summary": "Somatostatin analogs. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Somatostatin analogs. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "SSTR2/5 agonists.",
   "oneLiner": "SSTR2/5 agonists.",
   "fda": "Approved: Sandostatin/LAR, Mycapssa; Somatuline Depot.",
@@ -1194,7 +1194,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "Oral non-peptide GLP-1 RA. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Oral non-peptide GLP-1 RA. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Small-molecule GLP-1R agonist, once-daily oral without food restriction.",
   "oneLiner": "Small-molecule GLP-1R agonist, once-daily oral without food restriction.",
   "fda": "Approved Apr 1 2026: Foundayo (chronic weight management, adults)",
@@ -1228,7 +1228,7 @@
   "goalLabels": [
    "Muscle / body composition"
   ],
-  "summary": "AAS. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "AAS. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "Oral AAS.",
   "oneLiner": "Oral AAS.",
   "fda": "FDA withdrew approval Jun 2023; determined withdrawn for safety/effectiveness (liver risks)",
@@ -1271,7 +1271,7 @@
   "goalLabels": [
    "Sexual function"
   ],
-  "summary": "Neurohypophyseal hormone. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Neurohypophyseal hormone. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "OXTR agonist.",
   "oneLiner": "OXTR agonist.",
   "fda": "Approved: Pitocin (IV obstetric). Intranasal not approved in US.",
@@ -1305,7 +1305,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "Amylin analog. Research verification: Partial. 0 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Amylin analog. Research verification: Partial. 0 human study record(s) in the 503MD studies database.",
   "mechanism": "Amylin agonist.",
   "oneLiner": "Amylin agonist.",
   "fda": "Approved: Symlin.",
@@ -1329,7 +1329,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "GIP/GLP-1/glucagon triple agonist. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "GIP/GLP-1/glucagon triple agonist. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "Triple agonist; t½ ~6 d.",
   "oneLiner": "Triple agonist; t½ ~6 d.",
   "fda": "Investigational; Lilly submission planned (reported Q1 2027).",
@@ -1372,7 +1372,7 @@
   "goalLabels": [
    "Muscle / body composition"
   ],
-  "summary": "Selective androgen receptor modulators. Research verification: Yes (TGA pending). 4 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Selective androgen receptor modulators. Research verification: Yes. 4 human study record(s) in the 503MD studies database.",
   "mechanism": "Tissue-selective AR agonists.",
   "oneLiner": "Tissue-selective AR agonists.",
   "fda": "None approved; FDA warns against SARMs in supplements.",
@@ -1435,7 +1435,7 @@
    "Muscle / body composition",
    "Sleep"
   ],
-  "summary": "GHRH(1-29). Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "GHRH(1-29). Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "GHRH-R agonist, t½ minutes.",
   "oneLiner": "GHRH-R agonist, t½ minutes.",
   "fda": "Geref approved 1990s, withdrawn by sponsor (not for safety).",
@@ -1469,7 +1469,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "MC4R agonist. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "MC4R agonist. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "MC4R agonist.",
   "oneLiner": "MC4R agonist.",
   "fda": "Approved: Imcivree.",
@@ -1503,7 +1503,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "Glucagon/GLP-1 dual agonist. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Glucagon/GLP-1 dual agonist. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Glucagon/GLP-1 dual agonist.",
   "oneLiner": "Glucagon/GLP-1 dual agonist.",
   "fda": "Phase 3 (SYNCHRONIZE) — not FDA-approved.",
@@ -1537,7 +1537,7 @@
   "goalLabels": [
    "Recovery / injury"
   ],
-  "summary": "Actin-binding peptide. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Actin-binding peptide. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Tβ4 sequesters G-actin; TB-500 = LKKTETQ fragment.",
   "oneLiner": "Tβ4 sequesters G-actin; TB-500 = LKKTETQ fragment.",
   "fda": "Not approved.",
@@ -1572,7 +1572,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "GHRH analog. Research verification: Yes (TGA pending). 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "GHRH analog. Research verification: Yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "Stabilized GHRH(1-44).",
   "oneLiner": "Stabilized GHRH(1-44).",
   "fda": "Approved: Egrifta SV/WR (HIV lipodystrophy).",
@@ -1619,7 +1619,7 @@
    "Muscle / body composition",
    "Sexual function"
   ],
-  "summary": "Androgen. Research verification: Yes (TGA pending). 5 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Androgen. Research verification: Yes. 5 human study record(s) in the 503MD studies database.",
   "mechanism": "AR agonist; esters (cypionate, enanthate, undecanoate), gels, pellets, oral TU.",
   "oneLiner": "AR agonist; esters (cypionate, enanthate, undecanoate), gels, pellets, oral TU.",
   "fda": "Approved for male hypogonadism (multiple products).",
@@ -1689,7 +1689,7 @@
   "goalLabels": [
    "Hormone optimization / menopause / low T"
   ],
-  "summary": "Thyroid hormones. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Thyroid hormones. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "TR agonists.",
   "oneLiner": "TR agonists.",
   "fda": "Approved (levothyroxine, liothyronine).",
@@ -1723,7 +1723,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "GIP/GLP-1 dual agonist. Research verification: Yes (TGA pending). 3 human study record(s) in the FitClinicMD studies database.",
+  "summary": "GIP/GLP-1 dual agonist. Research verification: Yes. 3 human study record(s) in the 503MD studies database.",
   "mechanism": "Dual GIP/GLP-1R agonist; t½ ~5 d.",
   "oneLiner": "Dual GIP/GLP-1R agonist; t½ ~5 d.",
   "fda": "Approved: Mounjaro (T2D), Zepbound (obesity; moderate-severe OSA with obesity).",
@@ -1771,7 +1771,7 @@
   "classLabel": "Metabolic (other)",
   "goals": [],
   "goalLabels": [],
-  "summary": "CNP analog. Research verification: Yes (TGA pending). 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "CNP analog. Research verification: Yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "NPR-B agonist.",
   "oneLiner": "NPR-B agonist.",
   "fda": "Approved: Voxzogo.",
@@ -1805,7 +1805,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "GLP-1 RA. Research verification: Yes (TGA pending). Origin: India. Citations verified: yes. 8 human study record(s) in the FitClinicMD studies database.",
+  "summary": "GLP-1 RA. Research verification: Yes. Origin: India. Citations verified: yes. 8 human study record(s) in the 503MD studies database.",
   "mechanism": "GLP-1R agonist; t½ ~7 d (SC weekly); oral formulation with SNAC.",
   "oneLiner": "GLP-1R agonist; t½ ~7 d (SC weekly); oral formulation with SNAC.",
   "fda": "Approved: Ozempic (T2D, CV, CKD), Wegovy SC (obesity ≥12 y, CV risk reduction), Rybelsus (oral T2D), Wegovy oral 25 mg (obesity; approved Dec 2025 — label",
@@ -1902,7 +1902,7 @@
   "goalLabels": [
    "Cognition"
   ],
-  "summary": "Porcine brain peptide mixture. Research verification: Yes (TGA pending). Origin: Austria (EVER Pharma); heavy use in Russia, E. Europe, China, Asia. Citations verified: yes. 6 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Porcine brain peptide mixture. Research verification: Yes. Origin: Austria (EVER Pharma); heavy use in Russia, E. Europe, China, Asia. Citations verified: yes. 6 human study record(s) in the 503MD studies database.",
   "mechanism": "Neurotrophic mixture.\n(East) Porcine-brain-derived mixture of low-molecular-weight peptides and amino acids; proposed neurotrophic action.",
   "oneLiner": "Neurotrophic mixture.",
   "fda": "Not approved in US.",
@@ -1983,7 +1983,7 @@
    "Longevity",
    "Sleep"
   ],
-  "summary": "Synthetic tetrapeptide. Research verification: Yes (TGA pending). Origin: Russia (Khavinson, St. Petersburg Institute of Bioregulation & Gerontology). Citations verified: yes. 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Synthetic tetrapeptide. Research verification: Yes. Origin: Russia (Khavinson, St. Petersburg Institute of Bioregulation & Gerontology). Citations verified: yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "Claimed telomerase activation.\n(East) Epithalamin = bovine pineal peptide extract; Epitalon = synthetic tetrapeptide Ala-Glu-Asp-Gly. In telomerase-negative human fetal fibroblasts, Epitalon induced telomerase catalytic-subunit expression and telomere elongation (in vitro only) 3.",
   "oneLiner": "Claimed telomerase activation.",
   "fda": "Not approved.",
@@ -2027,7 +2027,7 @@
   "goalLabels": [
    "Muscle / body composition"
   ],
-  "summary": "Growth hormone. Research verification: Yes (TGA pending). Origin: China, Russia. Citations verified: yes. 5 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Growth hormone. Research verification: Yes. Origin: China, Russia. Citations verified: yes. 5 human study record(s) in the 503MD studies database.",
   "mechanism": "GH receptor agonist.",
   "oneLiner": "GH receptor agonist.",
   "fda": "Approved for pediatric/adult GHD and others.",
@@ -2093,7 +2093,7 @@
   "classLabel": "Metabolic (other)",
   "goals": [],
   "goalLabels": [],
-  "summary": "Insulin. Research verification: Partial. Origin: India, China. Citations verified: yes. 0 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Insulin. Research verification: Partial. Origin: India, China. Citations verified: yes. 0 human study record(s) in the 503MD studies database.",
   "mechanism": "Insulin receptor agonist.",
   "oneLiner": "Insulin receptor agonist.",
   "fda": "Approved (many).",
@@ -2119,7 +2119,7 @@
    "Skin",
    "Recovery / injury"
   ],
-  "summary": "Food/dietary supplement. Research verification: Yes (TGA pending). Origin: Japan. Citations verified: yes. 4 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Food/dietary supplement. Research verification: Yes. Origin: Japan. Citations verified: yes. 4 human study record(s) in the 503MD studies database.",
   "mechanism": "Hydrolysate di/tripeptides.",
   "oneLiner": "Hydrolysate di/tripeptides.",
   "fda": "Dietary supplement / food; not a drug.",
@@ -2176,7 +2176,7 @@
   "classLabel": "Metabolic (other)",
   "goals": [],
   "goalLabels": [],
-  "summary": "PTH/PTHrP analogs. Research verification: Yes (TGA pending). Origin: Japan. Citations verified: yes. 3 human study record(s) in the FitClinicMD studies database.",
+  "summary": "PTH/PTHrP analogs. Research verification: Yes. Origin: Japan. Citations verified: yes. 3 human study record(s) in the 503MD studies database.",
   "mechanism": "PTH1R anabolic.",
   "oneLiner": "PTH1R anabolic.",
   "fda": "Approved: Forteo, Tymlos.",
@@ -2224,7 +2224,7 @@
   "classLabel": "Immune / thymic",
   "goals": [],
   "goalLabels": [],
-  "summary": "Thymic immunomodulator. Research verification: Yes (TGA pending). Origin: China (widely used). Citations verified: yes. 4 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Thymic immunomodulator. Research verification: Yes. Origin: China (widely used). Citations verified: yes. 4 human study record(s) in the 503MD studies database.",
   "mechanism": "T-cell maturation, TLR signaling.\n(East) Thymic peptide immunomodulators.",
   "oneLiner": "T-cell maturation, TLR signaling.",
   "fda": "Not FDA-approved (Zadaxin approved in other countries).",
@@ -2285,7 +2285,7 @@
   "goalLabels": [
    "Cognition"
   ],
-  "summary": "Neuropeptides. Research verification: Yes (TGA pending). Origin: Russia (IMG RAS / Zakusov Institute; Peptogen). Citations verified: yes. 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Neuropeptides. Research verification: Yes. Origin: Russia (IMG RAS / Zakusov Institute; Peptogen). Citations verified: yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Tuftsin analog / ACTH(4-10) analog.\n(East) Synthetic tuftsin analog; enkephalin-degradation modulation (serum leu-enkephalin half-life changes observed in trial) 1.",
   "oneLiner": "Tuftsin analog / ACTH(4-10) analog.",
   "fda": "Not approved.",
@@ -2319,7 +2319,7 @@
   "goalLabels": [
    "Cognition"
   ],
-  "summary": "Neuropeptides. Research verification: Yes (TGA pending). Origin: Russia (Institute of Molecular Genetics RAS; Peptogen). Citations verified: yes. 3 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Neuropeptides. Research verification: Yes. Origin: Russia (Institute of Molecular Genetics RAS; Peptogen). Citations verified: yes. 3 human study record(s) in the 503MD studies database.",
   "mechanism": "Tuftsin analog / ACTH(4-10) analog.\n(East) ACTH(4-7) analog with Pro-Gly-Pro; neurotrophic (BDNF) effects mainly in animal work; no corticotropic activity.",
   "oneLiner": "Tuftsin analog / ACTH(4-10) analog.",
   "fda": "Not approved.",
@@ -2372,7 +2372,7 @@
   "goalLabels": [
    "Recovery / injury"
   ],
-  "summary": "Origin: Austria/Russia (Takeda, later others); widely used in Russia/E. Europe. Citations verified: yes. 0 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Austria/Russia (Takeda, later others); widely used in Russia/E. Europe. Citations verified: yes. 0 human study record(s) in the 503MD studies database.",
   "mechanism": "",
   "oneLiner": "Origin: Austria/Russia (Takeda, later others); widely used in Russia/E.",
   "fda": "",
@@ -2384,7 +2384,7 @@
  },
  "bromantane": {
   "slug": "bromantane",
-  "name": "Bromantane (Ladasten) [NEW, sport]",
+  "name": "Bromantane (Ladasten)",
   "tier": 3,
   "grade": "B-",
   "gradeLetter": "B",
@@ -2396,7 +2396,7 @@
   "goalLabels": [
    "Cognition"
   ],
-  "summary": "Origin: Russia. Citations verified: yes. 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Russia. Citations verified: yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "",
   "oneLiner": "Origin: Russia.",
   "fda": "",
@@ -2427,7 +2427,7 @@
  },
  "china-glp1": {
   "slug": "china-glp1",
-  "name": "Chinese GLP-1 agonists: beinaglutide, PEG-loxenatide [NEW split]",
+  "name": "Chinese GLP-1 agonists: beinaglutide, PEG-loxenatide",
   "tier": 3,
   "grade": "A- (phase 3 RCTs)",
   "gradeLetter": "A",
@@ -2439,7 +2439,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "Origin: China. Citations verified: yes. 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: China. Citations verified: yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "",
   "oneLiner": "Origin: China.",
   "fda": "",
@@ -2482,7 +2482,7 @@
   "goalLabels": [
    "Cognition"
   ],
-  "summary": "Origin: Russia (Geropharm). Citations verified: yes. 3 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Russia (Geropharm). Citations verified: yes. 3 human study record(s) in the 503MD studies database.",
   "mechanism": "Polypeptide fraction from cerebral cortex of livestock; claimed neuroprotective.",
   "oneLiner": "Polypeptide fraction from cerebral cortex of livestock; claimed neuroprotective.",
   "fda": "",
@@ -2530,7 +2530,7 @@
   "classLabel": "Immune / thymic",
   "goals": [],
   "goalLabels": [],
-  "summary": "Origin: Russia (Polysan). Citations verified: yes. 3 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Russia (Polysan). Citations verified: yes. 3 human study record(s) in the 503MD studies database.",
   "mechanism": "Low-molecular-weight interferon inducer (non-peptide).",
   "oneLiner": "Low-molecular-weight interferon inducer (non-peptide).",
   "fda": "",
@@ -2582,7 +2582,7 @@
   "goalLabels": [
    "Longevity"
   ],
-  "summary": "Origin: Russia. Citations verified: partial. 0 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Russia. Citations verified: partial. 0 human study record(s) in the 503MD studies database.",
   "mechanism": "Hypothesis that di-/tripeptides enter cells and bind histones/DNA to alter gene expression. Khavinson et al. 2020 review proposes Pinealon (Glu-Asp-Arg) binds histones/RNA/DNA and modulates MAPK/ERK, caspase-3/p53, SOD2/GPX1 and other pathways in Alzheimer's models 1; a 2022 systematic review on peptide regulation of gene expression 2.",
   "oneLiner": "Hypothesis that di-/tripeptides enter cells and bind histones/DNA to alter gene expression.",
   "fda": "",
@@ -2606,7 +2606,7 @@
   "goalLabels": [
    "Recovery / injury"
   ],
-  "summary": "Origin: USSR/Russia. Citations verified: partial. 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: USSR/Russia. Citations verified: partial. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Synthetic Leu-enkephalin analog Tyr-D-Ala-Gly-Phe-Leu-Arg.",
   "oneLiner": "Synthetic Leu-enkephalin analog Tyr-D-Ala-Gly-Phe-Leu-Arg.",
   "fda": "",
@@ -2628,7 +2628,7 @@
  },
  "ecdysterone": {
   "slug": "ecdysterone",
-  "name": "Ecdysterone (20-hydroxyecdysone) [NEW, sport]",
+  "name": "Ecdysterone (20-hydroxyecdysone)",
   "tier": 3,
   "grade": "B- (conflicting small RCTs)",
   "gradeLetter": "B",
@@ -2640,7 +2640,7 @@
   "goalLabels": [
    "Muscle / body composition"
   ],
-  "summary": "Origin: USSR-origin research (Leuzea/Rhaponticum); global supplement. Citations verified: yes. 3 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: USSR-origin research (Leuzea/Rhaponticum); global supplement. Citations verified: yes. 3 human study record(s) in the 503MD studies database.",
   "mechanism": "",
   "oneLiner": "Origin: USSR-origin research (Leuzea/Rhaponticum); global supplement.",
   "fda": "",
@@ -2680,7 +2680,7 @@
  },
  "efpeglenatide": {
   "slug": "efpeglenatide",
-  "name": "Efpeglenatide (Korea, Hanmi) [NEW, replaces Korea placeholder]",
+  "name": "Efpeglenatide (Korea, Hanmi)",
   "tier": 3,
   "grade": "A- (one large CVOT)",
   "gradeLetter": "A",
@@ -2692,7 +2692,7 @@
   "goalLabels": [
    "Weight loss"
   ],
-  "summary": "Origin: South Korea. Citations verified: yes. 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: South Korea. Citations verified: yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "",
   "oneLiner": "Origin: South Korea.",
   "fda": "",
@@ -2728,7 +2728,7 @@
    "Recovery / injury",
    "Skin"
   ],
-  "summary": "Origin: Cuba (CIGB). Citations verified: yes. 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Cuba (CIGB). Citations verified: yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "",
   "oneLiner": "Origin: Cuba (CIGB).",
   "fda": "",
@@ -2759,7 +2759,7 @@
  },
  "imunofan": {
   "slug": "imunofan",
-  "name": "Imunofan (Arg-α-Asp-Lys-Val-Tyr-Arg) [NEW]",
+  "name": "Imunofan (Arg-α-Asp-Lys-Val-Tyr-Arg)",
   "tier": 3,
   "grade": "C/B-",
   "gradeLetter": "C",
@@ -2767,7 +2767,7 @@
   "classLabel": "Immune / thymic",
   "goals": [],
   "goalLabels": [],
-  "summary": "Origin: Russia. Citations verified: partial. 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Russia. Citations verified: partial. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Synthetic hexapeptide (thymopoietin fragment-derived) immunomodulator 1.",
   "oneLiner": "Synthetic hexapeptide (thymopoietin fragment-derived) immunomodulator 1.",
   "fda": "",
@@ -2789,7 +2789,7 @@
  },
  "meldonium": {
   "slug": "meldonium",
-  "name": "Meldonium (Mildronate) [NEW, sport]",
+  "name": "Meldonium (Mildronate)",
   "tier": 3,
   "grade": "B- clinical (few trials); performance benefit unproven",
   "gradeLetter": "B",
@@ -2797,7 +2797,7 @@
   "classLabel": "Metabolic (other)",
   "goals": [],
   "goalLabels": [],
-  "summary": "Origin: Latvia (Grindeks); used in Russia/E. Europe. Citations verified: yes. 0 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Latvia (Grindeks); used in Russia/E. Europe. Citations verified: yes. 0 human study record(s) in the 503MD studies database.",
   "mechanism": "Inhibits carnitine biosynthesis → reduced β-oxidation, shift to glycolysis; anti-ischemic 2.",
   "oneLiner": "Inhibits carnitine biosynthesis → reduced β-oxidation, shift to glycolysis; anti-ischemic 2.",
   "fda": "",
@@ -2821,7 +2821,7 @@
   "goalLabels": [
    "Cognition"
   ],
-  "summary": "Origin: Russia (Pharmasoft). Citations verified: yes. 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Russia (Pharmasoft). Citations verified: yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "3-hydroxypyridine antioxidant (non-peptide).",
   "oneLiner": "3-hydroxypyridine antioxidant (non-peptide).",
   "fda": "",
@@ -2855,7 +2855,7 @@
   "goalLabels": [
    "Cognition"
   ],
-  "summary": "Origin: Russia (Zakusov Institute). Citations verified: yes. 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Russia (Zakusov Institute). Citations verified: yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "N-phenylacetyl-L-prolylglycine ethyl ester (dipeptide-derived).",
   "oneLiner": "N-phenylacetyl-L-prolylglycine ethyl ester (dipeptide-derived).",
   "fda": "",
@@ -2886,7 +2886,7 @@
  },
  "oral-turinabol": {
   "slug": "oral-turinabol",
-  "name": "Oral-Turinabol (4-chlorodehydromethyltestosterone) — GDR history [NEW, sport]",
+  "name": "Oral-Turinabol (4-chlorodehydromethyltestosterone) — GDR history",
   "tier": 3,
   "grade": "History/toxicology only",
   "gradeLetter": "D",
@@ -2898,7 +2898,7 @@
   "goalLabels": [
    "Muscle / body composition"
   ],
-  "summary": "Origin: East Germany (VEB Jenapharm). Citations verified: yes. 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: East Germany (VEB Jenapharm). Citations verified: yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "",
   "oneLiner": "Origin: East Germany (VEB Jenapharm).",
   "fda": "",
@@ -2943,7 +2943,7 @@
    "Sleep",
    "Cognition"
   ],
-  "summary": "Origin: USSR/Russia (1960s). Citations verified: yes. 3 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: USSR/Russia (1960s). Citations verified: yes. 3 human study record(s) in the 503MD studies database.",
   "mechanism": "GABA-B (some GABA-A) agonist, baclofen analog 1.",
   "oneLiner": "GABA-B (some GABA-A) agonist, baclofen analog 1.",
   "fda": "",
@@ -2995,7 +2995,7 @@
   "goalLabels": [
    "Cognition"
   ],
-  "summary": "Origin: Russia. Citations verified: yes. 2 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Russia. Citations verified: yes. 2 human study record(s) in the 503MD studies database.",
   "mechanism": "",
   "oneLiner": "Origin: Russia.",
   "fda": "",
@@ -3038,7 +3038,7 @@
   "goalLabels": [
    "Longevity"
   ],
-  "summary": "Origin: USSR/Russia (Morozov & Khavinson). Citations verified: yes. 1 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: USSR/Russia (Morozov & Khavinson). Citations verified: yes. 1 human study record(s) in the 503MD studies database.",
   "mechanism": "Polypeptide complex extracted from bovine thymus; immunomodulator (T-cell function).",
   "oneLiner": "Polypeptide complex extracted from bovine thymus; immunomodulator (T-cell function).",
   "fda": "",
@@ -3068,7 +3068,7 @@
   "classLabel": "Immune / thymic",
   "goals": [],
   "goalLabels": [],
-  "summary": "Origin: Russia (Cytomed). Citations verified: partial. 0 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: Russia (Cytomed). Citations verified: partial. 0 human study record(s) in the 503MD studies database.",
   "mechanism": "Synthetic dipeptide alpha-glutamyl-tryptophan (immunomodulator derived from thymalin research).",
   "oneLiner": "Synthetic dipeptide alpha-glutamyl-tryptophan (immunomodulator derived from thymalin research).",
   "fda": "",
@@ -3080,7 +3080,7 @@
  },
  "trimetazidine": {
   "slug": "trimetazidine",
-  "name": "Trimetazidine [NEW, sport]",
+  "name": "Trimetazidine",
   "tier": 3,
   "grade": "—",
   "gradeLetter": "D",
@@ -3088,7 +3088,7 @@
   "classLabel": "Metabolic (other)",
   "goals": [],
   "goalLabels": [],
-  "summary": "Origin: France origin; heavy use in Russia/E. Europe. Citations verified: partial. 0 human study record(s) in the FitClinicMD studies database.",
+  "summary": "Origin: France origin; heavy use in Russia/E. Europe. Citations verified: partial. 0 human study record(s) in the 503MD studies database.",
   "mechanism": "",
   "oneLiner": "Origin: France origin; heavy use in Russia/E.",
   "fda": "",
