@@ -11,25 +11,31 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # NOTE: job name kept as the legacy required-status-check context
+  # ("Lint · Typecheck · Build") so branch protection keeps passing after the
+  # Next.js → static-site migration. 503MD now ships plain HTML/CSS with no
+  # build step, so this job runs static sanity checks instead of a Node build.
+  # The required-check name can be renamed in branch protection when convenient.
   build:
     name: Lint · Typecheck · Build
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-      - name: Setup Node
-        uses: actions/setup-node@v7
-        with:
-          node-version: 20
-          cache: npm
-      - name: Install
-        run: npm ci
-      - name: Lint
-        run: npm run lint --if-present
-      - name: Typecheck
-        run: npm run typecheck --if-present
-      - name: Build
-        run: npm run build --if-present
+      - uses: actions/checkout@v7
+
+      - name: Entry page present
+        run: test -f index.html
+
+      - name: Internal links resolve
+        run: |
+          set -e
+          miss=0
+          for f in *.html; do
+            for t in $(grep -oE 'href="[^"#:]+\.html' "$f" | sed 's/href="//'); do
+              if [ ! -f "$t" ]; then echo "BROKEN LINK: $f -> $t"; miss=1; fi
+            done
+          done
+          if [ "$miss" != "0" ]; then echo "::error::Broken internal link(s)."; exit 1; fi
+          echo "All internal .html links resolve."
 
   phi-guard:
     name: PHI-free zone guard
@@ -37,14 +43,19 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       # 503MD's public site is a PHI-free educational reference + provider
-      # gateway. It must never collect health information or load ad/analytics
-      # pixels. Any clinical/fulfillment layer lives behind a separate system.
-      - name: Scan for forbidden trackers / PHI collection
+      # gateway. It is script-free by design and must never load ad/analytics
+      # pixels or collect health information. Any clinical/ordering layer lives
+      # on a separate platform.
+      - name: Scan for forbidden trackers and scripts
         run: |
           set -e
-          PATTERN='connect\.facebook\.net|fbevents\.js|googletagmanager\.com|google-analytics\.com|gtag\(|fbq\(|hotjar|clarity\.ms|tiktok.*pixel'
-          if grep -rInE "$PATTERN" src/ 2>/dev/null; then
+          TRACKERS='connect\.facebook\.net|fbevents\.js|googletagmanager\.com|google-analytics\.com|gtag\(|fbq\(|hotjar|clarity\.ms|tiktok.*pixel'
+          if grep -rInE "$TRACKERS" --include='*.html' . ; then
             echo "::error::Forbidden third-party tracker found in the PHI-free zone."
             exit 1
           fi
-          echo "No forbidden trackers found."
+          if grep -rInE '<script' --include='*.html' . ; then
+            echo "::error::A <script> tag was found. 503MD ships no JavaScript by design."
+            exit 1
+          fi
+          echo "No trackers or scripts found."

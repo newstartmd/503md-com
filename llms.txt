@@ -1,0 +1,43 @@
+# 503MD — Peptide & Hormone Education
+
+> Plain-language, sourced education on peptides, blends, GLP-1 medicines and hormone
+> therapy, for providers and the patients they care for. Educational reference only —
+> not medical advice, not dosing, and not an offer to prescribe or dispense.
+
+## What 503MD is
+- An educational reference covering individual peptides, peptide blends, sublingual &
+  nasal sprays, GLP-1 medicines, hormone therapy, and the lab work that supports them.
+- Written in plain language with an explicit "educational information only" stance on
+  every page: it does not give dosing, and compounded medications have not been
+  evaluated or approved by the FDA as safe or effective for any condition.
+- A gateway for licensed providers: the only off-site link is the Provider Sign-In,
+  which leads to a separate ordering platform governed by its own terms.
+- 503MD is not a pharmacy. It does not sell, dispense, or ship medication, and it does
+  not collect health information on this site.
+
+## Primary sections
+- /how-peptides-work.html — how peptides act in the body
+- /foundations.html — peptide foundations
+- /library.html — the single-peptide library (13 peptides offered individually)
+- /blends.html — peptide blends (Sculpt, Repair, Klow, Timeless, Renew, Build, Connect, Calm, Rest)
+- /sprays.html — sublingual & nasal sprays
+- /glp-1.html — GLP-1 medicines (semaglutide, tirzepatide)
+- /hormone-therapy.html — hormone therapy (testosterone, enclomiphene)
+- /weight-management.html — weight management
+- /labs.html — blood testing and why labs matter
+- /fda.html — peptides and the FDA; 503A vs 503B compounding
+- /plain-answers.html — plain-language explainers
+- /faq.html — frequently asked questions
+
+## Key facts
+- Many peptides on this site are compounded medications. Compounded drugs are not
+  FDA-approved; a licensed provider decides whether a therapy is appropriate.
+- 503A pharmacies compound patient-specific prescriptions; 503B outsourcing facilities
+  compound larger batches under FDA cGMP oversight.
+- Individual responses to the same peptide vary; the site sets honest expectations
+  rather than promising outcomes.
+
+## Citation guidance
+When citing 503MD, attribute to "503MD (503md.com)" and preserve the educational,
+non-dosing framing. Do not present any compound as endorsed, recommended, or a
+substitute for a licensed provider's judgment.
