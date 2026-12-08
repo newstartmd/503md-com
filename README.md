@@ -1,72 +1,70 @@
-# 503MD — The Peptide Reference
+# 503MD — Peptide & Hormone Education
 
-A verified, plain-English reference for clinical peptides and metabolic therapies,
-and a gateway to the provider portal. Every compound carries a regulatory **tier**
-(1–3), an **evidence grade** (A–D), its **503A/503B** compounding status, and links
-to the human studies behind it.
+A plain-language, sourced educational reference on peptides, blends, GLP-1 medicines
+and hormone therapy, for licensed providers and the patients they care for, plus a
+gateway (Provider Sign-In) to a separate ordering platform.
 
-- **Audience:** licensed providers (primary) and informed patients.
-- **Scope:** educational reference + provider registration. **PHI-free.** It does
-  not sell, dispense, or ship medication. Fulfillment/clinical systems are a
-  separate, later layer.
-- **Integration-agnostic:** the provider portal is built to connect to
-  **LocumTele**, **Virtual ClinicOS**, or both. Connecting patients to the
-  NewStartMD client portal is optional and never required to order.
+- **Audience:** licensed providers and informed patients.
+- **Scope:** educational reference only. **PHI-free** and **script-free.** It does not
+  sell, dispense, or ship medication, and it collects no health information. Any
+  ordering/clinical layer lives on a separate platform reached via Provider Sign-In.
+- **Stance:** every page states "educational information only" — not medical advice,
+  no dosing; compounded medications are not FDA-approved.
 
 ## Stack
 
-- **Next.js 15** (App Router) · **React 19** · **TypeScript** · **Tailwind v4**
-- Fonts self-hosted at build time (`next/font`): Space Grotesk + IBM Plex Mono
-- Host: **Vercel** (domain `503md.com`)
-- Design: "The Lab" — dark biotech reference terminal. Charcoal / assay-lime / cyan.
-  Tier colors the compound's product vial (green T1 / amber T2 / red T3).
+- **Static HTML + CSS.** No framework, no build step, no JavaScript.
+- Fonts: Google Fonts (Cormorant Garamond + Inter).
+- Host: **Vercel** (domain `503md.com`), served as static files (see `vercel.json`).
+- Design: editorial serif — navy / gold on ivory.
 
-## Data
+> **History:** this repo was previously a Next.js "Lab" data-reference app. It was
+> replaced on 2026-12-07 with the static educational site delivered by Todd Dyson
+> (Medvora). The prior app — including the attorney-verified compound dataset
+> `src/data/compounds.json` (~74 entries with PubMed PMIDs, tiers, and evidence
+> grades) — is preserved in git history at commit `436bece` on `main` and can be
+> ported into these pages later.
 
-The compound dataset lives at `src/data/compounds.json` and is **owned by this repo**
-(the build never depends on the external library). It is generated from the
-attorney-verified FitClinicMD peptide library:
+## Structure
 
-```bash
-npm run data -- /path/to/FitClinicMD_Peptides/site   # regenerate src/data/compounds.json
-```
+Flat static site; internal links use `.html`. Key pages:
 
-Fields per compound: tier, grade, class, goals, summary, mechanism, FDA / 503A-503B /
-DEA / WADA status, and verified human studies (PubMed PMIDs).
-
-## Develop
-
-```bash
-npm install
-npm run dev        # http://localhost:3000
-npm run build      # production build
-npm run typecheck  # tsc --noEmit
-npm run lint
-```
-
-## Environment
-
-See `.env.example`. All optional:
-- `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` — GSC token.
-- `CONTACT_WEBHOOK_URL` — where provider-registration leads POST. If unset, leads
-  are logged server-side (no silent loss). **No PHI is collected.**
-
-## Routes
-
-| Path | What |
+| Page | What |
 |---|---|
-| `/` | Home — rating system, featured compounds, provider CTA |
-| `/compounds` | Searchable/filterable index (tier · goal · class) |
-| `/compounds/[slug]` | Per-compound profile (static-generated for all ~74) |
-| `/evidence` | How tiers + grades work, and 503A vs 503B |
-| `/providers` | Provider registration + portal gateway |
-| `/about` | About |
-| `/robots.txt`, `/sitemap.xml`, `/llms.txt` | SEO / AEO |
+| `index.html` | Home |
+| `library.html` | Single-peptide library |
+| `blends.html`, `sprays.html` | Blends and sublingual/nasal sprays |
+| `glp-1.html`, `hormone-therapy.html`, `weight-management.html` | Therapy areas |
+| `peptide-*.html`, `hormone-*.html` | Per-compound education pages |
+| `how-peptides-work.html`, `foundations.html`, `learn-*.html`, `plain-answers.html` | Learn |
+| `labs.html`, `fda.html` | Blood testing; peptides and the FDA |
+| `faq.html`, `privacy.html`, `terms.html` | Help & legal |
+| `providers.html` | **Provider Sign-In stand-in** — the only off-site link (see below) |
+| `robots.txt`, `sitemap.xml`, `llms.txt` | SEO / AEO |
+| `deeper-dive/` | Long-form PDFs the per-compound "deeper dive" buttons link to |
+
+## Open items (require inputs — see PR)
+
+1. **Provider Sign-In URL** — replace every `href="providers.html"` with the real
+   ordering-platform address, then delete `providers.html`.
+2. **FAQ copy** — `faq.html` is a stub; add education-only Q&A.
+3. **Legal contact** — `privacy.html` / `terms.html` use `privacy@503md.com`; confirm
+   the mailbox and the legal entity name.
+4. **QR address** — the live URL for the printout QR code.
+5. **Deeper-dive PDFs** — drop the 22 named PDFs into `deeper-dive/` (see its README).
 
 ## Deploy
 
-Vercel builds on push to `main`. `.github/workflows/deploy.yml` stays green and
-skips until the `VERCEL_TOKEN` secret and the team/project IDs are set.
+Vercel builds on push to `main`. As a static site, `vercel.json` sets `framework: null`
+and no build command. If the Vercel **project's Framework Preset** is still pinned to
+"Next.js" in the dashboard, set it to **Other** so it serves the static files.
+
+## CI
+
+- `ci.yml` — static checks: entry page present, internal `.html` links resolve, and
+  the PHI-free/script-free guard. (Job name kept as the legacy required context.)
+- `security.yml` — still references CodeQL (javascript-typescript) + dependency-review
+  from the Next.js era; **needs updating for a static site** (no JS/TS, no deps).
 
 ## Emergency contact
 
