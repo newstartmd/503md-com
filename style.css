@@ -62,9 +62,10 @@ a.card:hover{border-color:var(--blue);color:var(--navy);transform:translateY(-2p
 .refs{font-size:13px;color:var(--slate)}.refs li{margin-bottom:4px}
 .pn{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:20px;margin-top:36px;flex-wrap:wrap}
 .pn a{text-decoration:none;font-weight:600}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.chips a,.chips span{font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--navy);background:#fff}
-.chips a:hover{border-color:var(--blue);color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}
+.chips a{font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--blue);font-weight:600;background:#fff}
+.chips a:hover{border-color:var(--blue);background:#eef4fd}
+.chips span{font-size:13px;color:var(--slate)}
 /* steps */
 .steps{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));counter-reset:s}
 .steps div{border-top:2px solid var(--navy);padding-top:14px}
